@@ -1,10 +1,10 @@
 <p align="center">
-  <img src=".github/banner.png" alt="game-library-finder: find every installed PC game, from every store, in plain JavaScript" width="100%">
+  <img src="https://raw.githubusercontent.com/Cheesedigg/game-library-finder/main/.github/banner.png" alt="game-library-finder: find every installed PC game, from every store, in plain JavaScript" width="100%">
 </p>
 
 # game-library-finder
 
-[![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE) ![Node.js 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg) ![Windows](https://img.shields.io/badge/platform-Windows-blue.svg)
+[![npm](https://img.shields.io/npm/v/game-library-finder.svg?color=orange)](https://www.npmjs.com/package/game-library-finder) [![License: MIT](https://img.shields.io/badge/license-MIT-orange.svg)](LICENSE) ![Node.js 18+](https://img.shields.io/badge/node-%3E%3D18-brightgreen.svg) ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg) ![Windows](https://img.shields.io/badge/platform-Windows-blue.svg)
 
 Find the PC games installed on Windows from **every store**, in plain JavaScript.
 
