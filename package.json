@@ -1,0 +1,19 @@
+{
+  "name": "game-library-finder",
+  "version": "0.1.0",
+  "description": "Find installed PC games from every store (Steam, Epic, GOG, Xbox / Game Pass, EA, Ubisoft, Battle.net, Rockstar, Amazon, itch.io) in plain JavaScript. Zero dependencies, read-only.",
+  "main": "src/index.js",
+  "types": "index.d.ts",
+  "files": ["src", "index.d.ts", "README.md", "LICENSE"],
+  "scripts": {
+    "test": "node --test test/",
+    "example": "node examples/list-games.js"
+  },
+  "keywords": ["steam", "epic-games", "gog", "xbox", "game-pass", "games", "launcher", "library", "installed-games", "pc-gaming", "electron"],
+  "author": "CheeseDigg (https://cheesedigg.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/Cheesedigg/game-library-finder#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/Cheesedigg/game-library-finder.git" },
+  "bugs": { "url": "https://github.com/Cheesedigg/game-library-finder/issues" },
+  "engines": { "node": ">=18" }
+}
