@@ -10,7 +10,7 @@
     "example": "node examples/list-games.js"
   },
   "keywords": ["steam", "epic-games", "gog", "xbox", "game-pass", "games", "launcher", "library", "installed-games", "pc-gaming", "electron"],
-  "author": "CheeseDigg (https://cheesedigg.com)",
+  "author": "CheeseDigg (https://github.com/Cheesedigg)",
   "license": "MIT",
   "homepage": "https://github.com/Cheesedigg/game-library-finder#readme",
   "repository": { "type": "git", "url": "git+https://github.com/Cheesedigg/game-library-finder.git" },

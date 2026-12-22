@@ -14,7 +14,7 @@ Find the PC games installed on Windows from **every store**, in plain JavaScript
 - **Zero dependencies:** nothing to compile, and it works in Node.js and Electron
 - **Read-only:** it never changes, starts or uploads anything
 
-Made for and used in [CheeseDigg](https://cheesedigg.com).
+Made for and used in [CheeseDigg](https://github.com/Cheesedigg/cheesedigg-engine).
 
 ## Install
 
